@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Reasoning-effort setup page for DeepSeek Harness: detects models that expose no thinking levels and edits their llm-pi-ai reasoningEfforts declaration from a settings page",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",

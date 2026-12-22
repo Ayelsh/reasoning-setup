@@ -77,7 +77,9 @@ host 半边导入 `@deepseek-ai/cordis`、`@deepseek-ai/dsh-settings`、`@deepse
 
 ## 许可证
 
-本项目以 MIT 许可证发布，见 [LICENSE](LICENSE)。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目以 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，`LicenseRef-MITNC-1.0`）许可证发布，见 [LICENSE](LICENSE)。
 
 档位词表与校验规则镜像自 [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（MIT License, Copyright (c) 2026 DeepSeek）的 `packages/llm/llm-pi-ai/src/catalog.ts`，归属声明见 [NOTICE](NOTICE)。
 
